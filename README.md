@@ -15,7 +15,7 @@
 
 **Deutsch** · [English](#english) · [Français](#français) · [Español](#español)
 
-[![Enigma2 Player – neun Sender gleichzeitig und Bild im Bild, für Windows, macOS und Linux](bilder/Enigma2Player-Werbebild-de.jpg)](https://github.com/zakomania/enigma2player/releases/latest)
+[![Enigma2 Player – dein Receiver auf jedem Bildschirm: am PC und Mac, auf Smartphone, Tablet und Fernseher](bilder/Enigma2Player-Werbebild-de.jpg)](https://github.com/zakomania/enigma2player/releases/latest)
 
 </div>
 
@@ -38,6 +38,8 @@ Bild im Bild oder in frei schwebenden Fenstern.
 Die Links bleiben immer gleich und liefern automatisch die neueste Version.
 
 ### App für iPhone, iPad und Android
+
+![Enigma2 Player als App für Handy, Tablet und Fernseher – iPhone, iPad, Apple TV, Android und Android TV](bilder/Enigma2Player-Apps-de.jpg)
 
 <table>
 <tr>
@@ -263,7 +265,7 @@ Inhaber. Das Programm nutzt die Webschnittstellen der Receiver (OpenWebif bzw. D
 
 **Live TV, multiview and recordings from your Enigma2 receiver on your computer – for Windows, macOS and Linux.**
 
-[![Enigma2 Player – nine channels at once and picture-in-picture, for Windows, macOS and Linux](bilder/Enigma2Player-Werbebild-en.jpg)](https://github.com/zakomania/enigma2player/releases/latest)
+[![Enigma2 Player – your receiver on every screen: PC and Mac, phone, tablet and TV](bilder/Enigma2Player-Werbebild-en.jpg)](https://github.com/zakomania/enigma2player/releases/latest)
 
 Enigma2 Player plays live TV, radio and recordings from Enigma2 receivers (VU+, GigaBlue, Zgemma, Octagon … with
 OpenWebif, Dreamboxes including DreamOS) right on your PC or Mac – up to nine channels at once if you like, as
@@ -284,6 +286,8 @@ picture-in-picture or in floating windows.
 These links never change and always deliver the latest version.
 
 ### App for iPhone, iPad and Android
+
+![Enigma2 Player app for phone, tablet and TV – iPhone, iPad, Apple TV, Android and Android TV](bilder/Enigma2Player-Apps-en.jpg)
 
 <table>
 <tr>
