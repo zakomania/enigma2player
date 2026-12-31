@@ -10,7 +10,7 @@
 [![macOS 10.15+ Intel](https://img.shields.io/badge/macOS-10.15%2B%20%C2%B7%20Intel-2a6fd6)](#macos)
 [![Linux x86_64](https://img.shields.io/badge/Linux-x86__64-2a6fd6)](#linux)
 [![Raspberry Pi 4, 64 Bit](https://img.shields.io/badge/Raspberry%20Pi-4%20%C2%B7%2064%20Bit-2a6fd6)](#raspberry-pi)
-[![App für iPhone, iPad und Android](https://img.shields.io/badge/App-iPhone%20%C2%B7%20iPad%20%C2%B7%20Android-2a6fd6)](#app-für-iphone-ipad-und-android)
+[![App für iPhone, iPad, Android und Fire TV](https://img.shields.io/badge/App-iPhone%20%C2%B7%20iPad%20%C2%B7%20Android%20%C2%B7%20Fire%20TV-2a6fd6)](#app-für-iphone-ipad-android-und-fire-tv)
 [![Freeware](https://img.shields.io/badge/Lizenz-Freeware-17865a)](#lizenz-und-marken)
 
 **Deutsch** · [English](#english) · [Français](#français) · [Español](#español)
@@ -37,25 +37,32 @@ Bild im Bild oder in frei schwebenden Fenstern.
 
 Die Links bleiben immer gleich und liefern automatisch die neueste Version.
 
-### App für iPhone, iPad und Android
+### App für iPhone, iPad, Android und Fire TV
 
 ![Enigma2 Player als App für Handy, Tablet und Fernseher – iPhone, iPad, Apple TV, Android und Android TV](bilder/Enigma2Player-Apps-de.jpg)
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/App-Store-Badge-de.svg" alt="Laden im App Store" height="54"></a>
 <br><br>
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/QR-App-Store.png" alt="QR-Code: Enigma2 Player im App Store" width="170"></a>
 <br>
-<b>iPhone und iPad</b> · ab iOS 15
+<b>iPhone und iPad</b> · ab iOS 15<br><b>Apple TV</b> · ab tvOS 27
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/Google-Play-Badge-de.png" alt="Jetzt bei Google Play" height="54"></a>
 <br><br>
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/QR-Google-Play.png" alt="QR-Code: Enigma2 Player bei Google Play" width="170"></a>
 <br>
-<b>Android-Smartphone und -Tablet</b> · ab Android 7
+<b>Android-Smartphone, -Tablet und Android TV</b><br>ab Android 7
+</td>
+<td align="center" width="33%">
+<a href="https://www.amazon.de/dp/B0HY2QLCL9"><img src="bilder/Amazon-Appstore-Badge-de.png" alt="Erhältlich bei Amazon Appstore" height="54"></a>
+<br><br>
+<a href="https://www.amazon.de/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-de.png" alt="QR-Code: Enigma2 Player im Amazon Appstore" width="170"></a>
+<br>
+<b>Fire TV und Fire-Tablets</b><br>ab Fire OS 6
 </td>
 </tr>
 </table>
@@ -258,7 +265,7 @@ und kostenlos (Nutzungsbedingungen im Installer und im Programm unter Hilfe → 
 Open-Source-Bestandteile und ihre Lizenzen sind dort ebenfalls aufgeführt.
 
 „Enigma2“, „Dreambox“, „VU+“, „Apple“, „Mac“, „macOS“, „iPhone“, „iPad“,
-„App Store“, „Android“, „Google Play“, „Raspberry Pi“ und andere Namen sind Marken ihrer jeweiligen
+„App Store“, „Android“, „Google Play“, „Amazon“, „Fire TV“, „Raspberry Pi“ und andere Namen sind Marken ihrer jeweiligen
 Inhaber. Das Programm nutzt die Webschnittstellen der Receiver (OpenWebif bzw. Dreambox-Webinterface).
 
 ---
@@ -287,25 +294,32 @@ picture-in-picture or in floating windows.
 
 These links never change and always deliver the latest version.
 
-### App for iPhone, iPad and Android
+### App for iPhone, iPad, Android and Fire TV
 
 ![Enigma2 Player app for phone, tablet and TV – iPhone, iPad, Apple TV, Android and Android TV](bilder/Enigma2Player-Apps-en.jpg)
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/App-Store-Badge-en.svg" alt="Download on the App Store" height="54"></a>
 <br><br>
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/QR-App-Store.png" alt="QR code: Enigma2 Player on the App Store" width="170"></a>
 <br>
-<b>iPhone and iPad</b> · iOS 15 or later
+<b>iPhone and iPad</b> · iOS 15 or later<br><b>Apple TV</b> · tvOS 27 or later
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/Google-Play-Badge-en.png" alt="Get it on Google Play" height="54"></a>
 <br><br>
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/QR-Google-Play.png" alt="QR code: Enigma2 Player on Google Play" width="170"></a>
 <br>
-<b>Android phone and tablet</b> · Android 7 or later
+<b>Android phone, tablet and Android TV</b><br>Android 7 or later
+</td>
+<td align="center" width="33%">
+<a href="https://www.amazon.com/dp/B0HY2QLCL9"><img src="bilder/Amazon-Appstore-Badge-en.png" alt="Available at Amazon Appstore" height="54"></a>
+<br><br>
+<a href="https://www.amazon.com/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-en.png" alt="QR code: Enigma2 Player in the Amazon Appstore" width="170"></a>
+<br>
+<b>Fire TV and Fire tablets</b><br>Fire OS 6 or later
 </td>
 </tr>
 </table>
@@ -453,7 +467,7 @@ Enigma2 Player is free. If you like it, a voluntary donation is welcome: **[payp
 © 2026 Zakomania. All rights reserved. Enigma2 Player is freeware – free to use, may only be passed on unmodified and
 free of charge (terms of use in the installer and in the program under Help → About → Licenses). "Enigma2",
 "Dreambox", "VU+", "Apple", "Mac", "macOS", "iPhone", "iPad",
-"App Store", "Android", "Google Play", "Raspberry Pi" and other names are trademarks of their respective owners.
+"App Store", "Android", "Google Play", "Amazon", "Fire TV", "Raspberry Pi" and other names are trademarks of their respective owners.
 
 ---
 
@@ -471,24 +485,31 @@ français et 14 autres langues, mises à jour automatiques, sans droits d'admini
 - **Linux x86_64** (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora et plus récents) : [Enigma2Player-x86_64.AppImage](https://github.com/zakomania/enigma2player/releases/latest/download/Enigma2Player-x86_64.AppImage) – installer VLC avec le gestionnaire de paquets (`sudo apt install vlc`, pas de Snap ni de Flatpak), rendre le fichier exécutable (`chmod +x Enigma2Player-x86_64.AppImage`) et le lancer.
 - **Raspberry Pi 4** (Raspberry Pi OS (64-bit) avec bureau, Trixie) : [Enigma2Player-aarch64.AppImage](https://github.com/zakomania/enigma2player/releases/latest/download/Enigma2Player-aarch64.AppImage) – mettre le système à jour (`sudo apt update && sudo apt full-upgrade -y`, puis redémarrer), rendre le fichier exécutable (`chmod +x Enigma2Player-aarch64.AppImage`) et le lancer sans sudo. Multiview : jusqu'à 4 images, dont 2 en HD au plus. Pas de son sur le téléviseur : clic droit sur l’icône du haut-parleur en haut à droite → HDMI.
 
-**Application pour iPhone, iPad et Android** – gratuite, avec **Pro** en achat unique (sans abonnement) :
+**Application pour iPhone, iPad, Android et Fire TV** – gratuite, avec **Pro** en achat unique (sans abonnement) :
 multiview, image dans l'image, enregistrement et captures d'écran, télécommande et outils du récepteur.
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/App-Store-Badge-fr.svg" alt="Télécharger dans l'App Store" height="54"></a>
 <br><br>
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/QR-App-Store.png" alt="Code QR : Enigma2 Player dans l'App Store" width="170"></a>
 <br>
-<b>iPhone et iPad</b> · iOS 15 ou plus récent
+<b>iPhone et iPad</b> · dès iOS 15<br><b>Apple TV</b> · dès tvOS 27
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/Google-Play-Badge-fr.png" alt="Disponible sur Google Play" height="54"></a>
 <br><br>
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/QR-Google-Play.png" alt="Code QR : Enigma2 Player sur Google Play" width="170"></a>
 <br>
-<b>Smartphone et tablette Android</b> · dès Android 7
+<b>Smartphone, tablette et Android TV</b><br>dès Android 7
+</td>
+<td align="center" width="33%">
+<a href="https://www.amazon.fr/dp/B0HY2QLCL9"><img src="bilder/Amazon-Appstore-Badge-fr.png" alt="Disponible sur Amazon Appstore" height="54"></a>
+<br><br>
+<a href="https://www.amazon.fr/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-fr.png" alt="Code QR : Enigma2 Player dans l'Amazon Appstore" width="170"></a>
+<br>
+<b>Fire TV et tablettes Fire</b><br>dès Fire OS 6
 </td>
 </tr>
 </table>
@@ -509,24 +530,31 @@ actualizaciones automáticas, sin derechos de administrador.
 - **Linux x86_64** (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora y posteriores): [Enigma2Player-x86_64.AppImage](https://github.com/zakomania/enigma2player/releases/latest/download/Enigma2Player-x86_64.AppImage) – instala VLC con el gestor de paquetes (`sudo apt install vlc`, no Snap ni Flatpak), haz el archivo ejecutable (`chmod +x Enigma2Player-x86_64.AppImage`) y ábrelo.
 - **Raspberry Pi 4** (Raspberry Pi OS (64-bit) con escritorio, Trixie): [Enigma2Player-aarch64.AppImage](https://github.com/zakomania/enigma2player/releases/latest/download/Enigma2Player-aarch64.AppImage) – actualiza el sistema (`sudo apt update && sudo apt full-upgrade -y` y reinicia), haz el archivo ejecutable (`chmod +x Enigma2Player-aarch64.AppImage`) y ábrelo sin sudo. Multiview: hasta 4 imágenes, como máximo 2 en HD. ¿Sin sonido en el televisor? Botón derecho sobre el icono del altavoz arriba a la derecha → HDMI.
 
-**App para iPhone, iPad y Android** – gratuita, con **Pro** como compra única (sin suscripción): multiview,
+**App para iPhone, iPad, Android y Fire TV** – gratuita, con **Pro** como compra única (sin suscripción): multiview,
 imagen en imagen, grabación y capturas de pantalla, mando a distancia y herramientas del receptor.
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/App-Store-Badge-es.svg" alt="Descargar en el App Store" height="54"></a>
 <br><br>
 <a href="https://apps.apple.com/app/id6828738788"><img src="bilder/QR-App-Store.png" alt="Código QR: Enigma2 Player en el App Store" width="170"></a>
 <br>
-<b>iPhone y iPad</b> · iOS 15 o posterior
+<b>iPhone y iPad</b> · iOS 15 o posterior<br><b>Apple TV</b> · tvOS 27 o posterior
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/Google-Play-Badge-es.png" alt="Disponible en Google Play" height="54"></a>
 <br><br>
 <a href="https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile"><img src="bilder/QR-Google-Play.png" alt="Código QR: Enigma2 Player en Google Play" width="170"></a>
 <br>
-<b>Móvil y tableta Android</b> · Android 7 o posterior
+<b>Móvil, tableta y Android TV</b><br>Android 7 o posterior
+</td>
+<td align="center" width="33%">
+<a href="https://www.amazon.es/dp/B0HY2QLCL9"><img src="bilder/Amazon-Appstore-Badge-es.png" alt="Disponible en Amazon Appstore" height="54"></a>
+<br><br>
+<a href="https://www.amazon.es/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-es.png" alt="Código QR: Enigma2 Player en la Amazon Appstore" width="170"></a>
+<br>
+<b>Fire TV y tabletas Fire</b><br>Fire OS 6 o posterior
 </td>
 </tr>
 </table>
