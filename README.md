@@ -62,7 +62,7 @@ Die Links bleiben immer gleich und liefern automatisch die neueste Version.
 <br><br>
 <a href="https://www.amazon.de/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-de.png" alt="QR-Code: Enigma2 Player im Amazon Appstore" width="170"></a>
 <br>
-<b>Fire TV und Fire-Tablets</b><br>ab Fire OS 6
+<b>Fire TV und Fire-Tablets</b><br>ab Fire OS 6 · Vega OS
 </td>
 </tr>
 </table>
@@ -322,7 +322,7 @@ These links never change and always deliver the latest version.
 <br><br>
 <a href="https://www.amazon.com/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-en.png" alt="QR code: Enigma2 Player in the Amazon Appstore" width="170"></a>
 <br>
-<b>Fire TV and Fire tablets</b><br>Fire OS 6 or later
+<b>Fire TV and Fire tablets</b><br>Fire OS 6 or later · Vega OS
 </td>
 </tr>
 </table>
@@ -515,7 +515,7 @@ multiview, image dans l'image, enregistrement et captures d'écran, télécomman
 <br><br>
 <a href="https://www.amazon.fr/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-fr.png" alt="Code QR : Enigma2 Player dans l'Amazon Appstore" width="170"></a>
 <br>
-<b>Fire TV et tablettes Fire</b><br>dès Fire OS 6
+<b>Fire TV et tablettes Fire</b><br>dès Fire OS 6 · Vega OS
 </td>
 </tr>
 </table>
@@ -560,7 +560,7 @@ imagen en imagen, grabación y capturas de pantalla, mando a distancia y herrami
 <br><br>
 <a href="https://www.amazon.es/dp/B0HY2QLCL9"><img src="bilder/QR-Amazon-es.png" alt="Código QR: Enigma2 Player en la Amazon Appstore" width="170"></a>
 <br>
-<b>Fire TV y tabletas Fire</b><br>Fire OS 6 o posterior
+<b>Fire TV y tabletas Fire</b><br>Fire OS 6 o posterior · Vega OS
 </td>
 </tr>
 </table>
